@@ -1,0 +1,5 @@
+- [Spare Parts Workflow](memory/spare-parts-workflow.md) — 备件需求处理完整操作流程
+- [GG Gen Rules](memory/gg-gen-rules.md) — GG生成器筛选与判断规则详情
+- [No Record Default Qty](memory/no-record-default-qty.md) — 无记录备件补发默认5个
+- [GG Writeback Task](memory/gg-writeback-task.md) — GG确认后回写规则
+- [Safety Stock](../Safety%20Stock) — 安全库存计算（独立项目）

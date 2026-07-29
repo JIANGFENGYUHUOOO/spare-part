@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# GG 生成输出（每次运行重新生成）
+output/*.xlsx
+
+# 临时/备份文件
+*.tmp
+~$*.xlsx
+
+# lingxi-skill 解压目录（保留 zip 即可）
+lingxi-skill/
